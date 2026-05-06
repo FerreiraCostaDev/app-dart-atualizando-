@@ -1,6 +1,6 @@
 # meu_app
 
-A new Flutter project.
+Projeto em Desenvolvimento.
 
 ## Getting Started
 
